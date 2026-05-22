@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legado Activo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600;700&family=Raleway:ital,wght@0,200;0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">L<span class="gold">A</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio"      class="nav-a">Inicio</a></li>
+      <li><a href="#integrantes" class="nav-a">Integrantes</a></li>
+      <li><a href="#musica"      class="nav-a">Música</a></li>
+      <li><a href="#videos"      class="nav-a">Videos</a></li>
+      <li><a href="#contacto"    class="nav-a">Contacto</a></li>
+    </ul>
+    <button class="burger" id="burger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg-text">LEGADO</div>
+
+    <div class="hero-left">
+      <div class="hero-tag-wrap">
+        <div class="tag-dot"></div>
+        <span class="hero-tag">Grupo Sierreño</span>
+        <div class="tag-dot"></div>
+      </div>
+      <h1 class="hero-h1">
+        <span class="line-white">LEGADO</span>
+        <span class="line-gold">ACTIVO</span>
+      </h1>
+      <div class="hero-btns">
+        <a href="#musica"      class="btn btn-gold"><span>♪ Escuchar</span></a>
+        <a href="#integrantes" class="btn btn-ghost"><span>El Grupo</span></a>
+        <a href="#contacto"      class="btn btn-ghost"><span>Contratar</span></a>
+      </div>
+      <!-- Scroll badge -->
+      <div class="scroll-cue">
+        <div class="cue-line"></div><span>SCROLL</span>
+      </div>
+    </div>
+
+    <div class="hero-right" id="heroStage">
+      <!-- Orbit rings -->
+      <div class="orbit-wrap">
+        <div class="ring r1"></div>
+        <div class="ring r2"></div>
+        <div class="ring r3"></div>
+        <div class="orb-dot od1"></div>
+        <div class="orb-dot od2"></div>
+        <div class="orb-dot od3"></div>
+
+        <!-- Band photo -->
+        <div class="band-frame">
+          <div class="band-clip">
+            <img src="/public/IMG_6685.PNG" alt="Legado Activo" class="band-photo" />
+          </div>
+          <div class="band-glow"></div>
+          <svg class="band-border-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="200" cy="200" r="196"
+              fill="none"
+              stroke="url(#goldGrad)"
+              stroke-width="2"
+              stroke-dasharray="8 6"
+              stroke-linecap="round">
+              <animateTransform attributeName="transform" type="rotate"
+                from="0 200 200" to="360 200 200" dur="18s" repeatCount="indefinite"/>
+            </circle>
+            <defs>
+              <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f0d060"/>
+                <stop offset="50%" stop-color="#c9a227"/>
+                <stop offset="100%" stop-color="#7a5f0f"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="pulse-ring p1"></div>
+          <div class="pulse-ring p2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ DIVIDER ══════════ -->
+  <div class="divider"><div class="dline"></div><span>◆ LA ◆</span><div class="dline"></div></div>
+
+  <!-- ══════════ INTEGRANTES ══════════ -->
+  <section class="integrantes" id="integrantes">
+    <div class="sec-head">
+      <p class="sec-tag">Los Artistas</p>
+      <h2 class="sec-title">Integrantes</h2>
+    </div>
+
+    <div class="members-grid">
+
+      <!-- Angel Joss -->
+      <div class="member" data-delay="0">
+        <div class="member-photo-wrap">
+          <div class="member-outline outline-gold">
+            <img src="/public/IMG_6683.PNG" alt="Angel Joss" class="member-photo"
+                 onerror="this.src=mkPH('AJ')"/>
+          </div>
+          <div class="member-badge">🎤</div>
+          <div class="member-glow"></div>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Angel Joss</h3>
+          <p class="member-role">Voz Principal & Armonía</p>
+        </div>
+      </div>
+
+      <!-- Alex Martinez -->
+      <div class="member featured-member" data-delay="1">
+        <div class="member-photo-wrap">
+          <div class="member-outline outline-silver">
+            <img src="/public/IMG_6682.PNG" alt="Alex Martinez" class="member-photo"
+                 onerror="this.src=mkPH('AM')"/>
+          </div>
+          <div class="member-badge">🎺</div>
+          <div class="member-glow"></div>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Alex Martinez</h3>
+          <p class="member-role">Tuba</p>
+        </div>
+      </div>
+
+      <!-- Gael Brynk -->
+      <div class="member" data-delay="2">
+        <div class="member-photo-wrap">
+          <div class="member-outline outline-gold">
+            <img src="/public/IMG_6681.PNG" alt="Gael Brynk" class="member-photo"
+                 onerror="this.src=mkPH('GB')"/>
+          </div>
+          <div class="member-badge">🎸</div>
+          <div class="member-glow"></div>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Gael Brynk</h3>
+          <p class="member-role">Requinto</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ DIVIDER ══════════ -->
+  <div class="divider"><div class="dline"></div><span>◆ LA ◆</span><div class="dline"></div></div>
+
+  <!-- ══════════ MÚSICA ══════════ -->
+  <section class="musica" id="musica">
+    <div class="sec-head">
+      <p class="sec-tag">Streaming</p>
+      <h2 class="sec-title">Nuestra Música</h2>
+      <p class="sec-sub">Escucha las canciones más populares de Legado Activo</p>
+    </div>
+
+    <!-- Spotify embed player – Top tracks playlist -->
+    <div class="spotify-main-player">
+      <div class="sp-glow-top"></div>
+      <iframe
+        id="spMainEmbed"
+        src="https://open.spotify.com/embed/artist/6qrkHtgWakd3uTM1BCXL7y?utm_source=generator&theme=0"
+        width="100%"
+        height="460"
+        frameBorder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy"
+        style="border-radius:0">
+      </iframe>
+      <div class="sp-glow-bot"></div>
+    </div>
+
+    <!-- Nota artista ID -->
+    <p class="sp-note">
+      ✦ Reproduce directamente en Spotify &nbsp;|&nbsp;
+      <a href="https://open.spotify.com/artist/6qrkHtgWakd3uTM1BCXL7y" target="_blank" rel="noopener">
+        Ver perfil completo →
+      </a>
+    </p>
+  </section>
+
+  <!-- ══════════ DIVIDER ══════════ -->
+  <div class="divider"><div class="dline"></div><span>◆ LA ◆</span><div class="dline"></div></div>
+
+  <!-- ══════════ VIDEOS ══════════ -->
+  <section class="videos-sec" id="videos">
+    <div class="sec-head">
+      <p class="sec-tag">En Vivo</p>
+      <h2 class="sec-title">Videos</h2>
+    </div>
+
+    <div class="videos-grid">
+
+      <!-- Video 1: Ambiente en vivo -->
+      <div class="video-card" data-delay="0">
+        <div class="video-label">
+          <span class="vl-dot"></span>
+          <span>El Ambiente</span>
+        </div>
+        <div class="video-frame-wrap vertical">
+          <!-- Reemplaza el src con tu video de ambiente -->
+          <video
+            src="/public/IMG_7868.MOV"
+            class="video-el"
+            controls
+            playsinline
+            preload="metadata"
+            poster="/public/IMG_6685.PNG">
+          </video>
+          <div class="video-overlay" id="vOverlay1">
+            <button class="vplay-btn" onclick="playVideo(this)">
+              <div class="vplay-icon">▶</div>
+              <span>Ver video</span>
+            </button>
+          </div>
+        </div>
+        <div class="video-info">
+          <h3 class="video-title">El Ambiente que Ponen</h3>
+          <p class="video-desc">Así vibra la gente cuando Legado Activo toca en vivo.</p>
+        </div>
+      </div>
+
+      <!-- Video 2: Canción más reciente -->
+      <div class="video-card" data-delay="1">
+        <div class="video-label">
+          <span class="vl-dot"></span>
+          <span>Nuevo</span>
+        </div>
+        <div class="video-frame-wrap vertical">
+          <!-- Reemplaza el src con tu video de la canción -->
+          <video
+            src="/public/IMG_7737.MP4"
+            class="video-el"
+            controls
+            playsinline
+            preload="metadata"
+            poster="/public/IMG_6685.PNG">
+          </video>
+          <div class="video-overlay" id="vOverlay2">
+            <button class="vplay-btn" onclick="playVideo(this)">
+              <div class="vplay-icon">▶</div>
+              <span>Ver video</span>
+            </button>
+          </div>
+        </div>
+        <div class="video-info">
+          <h3 class="video-title">Canción Más Reciente</h3>
+          <p class="video-desc">El más nuevo de Legado Activo. ¡Dale play!</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ DIVIDER ══════════ -->
+  <div class="divider"><div class="dline"></div><span>◆ LA ◆</span><div class="dline"></div></div>
+
+  <!-- ══════════ CONTACTO ══════════ -->
+  <section class="contacto" id="contacto">
+    <div class="contact-ghost">ACTIVO</div>
+    <div class="contact-inner">
+      <div class="sec-head">
+        <p class="sec-tag">Conéctate</p>
+        <h2 class="sec-title">Contáctanos</h2>
+      </div>
+      <p class="contact-sub">¿Quieres contratarnos para tu evento? ¡Escríbenos por WhatsApp!</p>
+
+      <!-- WhatsApp Cards -->
+      <div class="wa-cards">
+        <a href="https://wa.me/529614507256?text=Hola%20Legado%20Activo%2C%20me%20interesa%20contratarlos%20para%20un%20evento"
+           target="_blank" class="wa-card">
+          <div class="wa-icon">
+            <svg viewBox="0 0 24 24" fill="#25D366" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+          </div>
+          <div class="wa-info">
+            <span class="wa-label">WhatsApp</span>
+            <strong class="wa-num">961 450 7256</strong>
+          </div>
+          <div class="wa-arrow">→</div>
+        </a>
+
+        <a href="https://wa.me/529651207516?text=Hola%20Legado%20Activo%2C%20me%20interesa%20contratarlos%20para%20un%20evento"
+           target="_blank" class="wa-card">
+          <div class="wa-icon">
+            <svg viewBox="0 0 24 24" fill="#25D366" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+          </div>
+          <div class="wa-info">
+            <span class="wa-label">WhatsApp</span>
+            <strong class="wa-num">965 120 7516</strong>
+          </div>
+          <div class="wa-arrow">→</div>
+        </a>
+      </div>
+
+      <!-- Redes sociales -->
+      <div class="social-row">
+        <a href="https://www.facebook.com/LegadoActivo" class="soc-card">
+          <span class="soc-ico">f</span><span class="soc-lbl">Facebook</span>
+        </a>
+        <a href="https://www.instagram.com/legado_activooficial/" class="soc-card">
+          <span class="soc-ico">ig</span><span class="soc-lbl">Instagram</span>
+        </a>
+        <a href="https://www.youtube.com/@LegadoActivo7" class="soc-card">
+          <span class="soc-ico">▶</span><span class="soc-lbl">YouTube</span>
+        </a>
+        <a href="https://open.spotify.com/artist/6qrkHtgWakd3uTM1BCXL7y" target="_blank" class="soc-card">
+          <span class="soc-ico">♫</span><span class="soc-lbl">Spotify</span>
+        </a>
+        <a href="https://www.tiktok.com/@legadoactivooficial" class="soc-card">
+          <span class="soc-ico">♪</span><span class="soc-lbl">TikTok</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="footer-logo">L<span class="gold">A</span></div>
+    <p class="footer-copy">© 2025 Legado Activo · Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
